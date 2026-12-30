@@ -1,0 +1,20 @@
+{
+  "name": "socialpsyproknowshare-plugins",
+  "interface": {
+    "displayName": "本土社會心理專業資源"
+  },
+  "plugins": [
+    {
+      "name": "socialpsyproknowshare",
+      "source": {
+        "source": "local",
+        "path": "./codex/socialpsyproknowshare"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
